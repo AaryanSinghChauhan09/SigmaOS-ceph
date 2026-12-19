@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ceph-maintenance
-description: Maintain SigmaOS-ceph (system): Ceph
+description: "Maintain SigmaOS-ceph (system): Ceph"
 ---
 
 # SigmaOS-ceph Maintenance & Parity Skill
