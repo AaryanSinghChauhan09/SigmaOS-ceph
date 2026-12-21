@@ -3,7 +3,7 @@ name = "SigmaOS-ceph"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-ceph — Cloud component for SigmaOS."
+description = "ceph.conf parser and cluster config manager"
 upstream = []
 
 [contract]
