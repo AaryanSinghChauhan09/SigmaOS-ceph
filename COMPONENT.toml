@@ -7,7 +7,7 @@ description = "ceph.conf parser and cluster config manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ceph"]
 depends_on = []
 
 [maturity]
