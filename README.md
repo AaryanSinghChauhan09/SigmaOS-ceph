@@ -1,6 +1,6 @@
 # SigmaOS-ceph
 
-- **Description:** Ceph
+- **Description:** SigmaOS-ceph — Cloud component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~542 non-empty LOC
 - **Tests:** `tests/` present
