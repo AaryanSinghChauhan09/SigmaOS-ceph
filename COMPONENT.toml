@@ -3,7 +3,7 @@ name = "SigmaOS-ceph"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Ceph"
+description = "SigmaOS-ceph — Cloud component for SigmaOS."
 upstream = []
 
 [contract]
