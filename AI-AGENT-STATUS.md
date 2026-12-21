@@ -7,21 +7,30 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ceph
-- **Description:** Ceph
+- **Description:** SigmaOS-ceph — Cloud component for SigmaOS.
 - **Implementation:** Rust — 3 source file(s), ~552 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
+- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-ceph.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Hardware and runtime integration
+- **Test evidence:** Compiles and passes AAA unit tests
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
