@@ -4,7 +4,7 @@ Ceph
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ceph`
 - **Maturity:** Implemented
 - **Language:** rust
 
